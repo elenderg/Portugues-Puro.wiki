@@ -9,6 +9,7 @@
 <p>N&atilde;o &eacute; necess&aacute;rio declarar um novo tipo de dado para cada membro de uma estrutura. Se o tipo de dado for utilizado apenas dentro do contexto da estrutura, voc&ecirc; pode utilizar a palavra-chave <strong>"denominado"</strong> (e suas respectivas flex&otilde;es em g&ecirc;nero e n&uacute;mero).</p>
 <p>A sintaxe geral &eacute;:</p>
 <code>&lt;artigo indefinido&gt; &lt;tipo&gt; denominado &lt;nome&gt;</code>
+<p>&nbsp;</p>
 <p>Exemplo:</p>
 <pre>
 Um DEVMODE &eacute; uma estrutura com
