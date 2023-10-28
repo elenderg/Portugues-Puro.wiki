@@ -67,3 +67,37 @@ Um n&uacute;mero &eacute; uma estrutura com
 <p><img src="https://2907300051-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FW9DLU1YMdC8rZiJDCRdo%2Fuploads%2FZ0aBAV1NIaNApivMAURQ%2Fimage.png?alt=media&amp;token=75c82a08-ff10-4453-bf7c-ebf4fe822c47"/></p>
 <p>Conforme a implementa&ccedil;&atilde;o dada acima, cada word ser&aacute; armazenada da seguinte forma:</p>
 <p><img src="https://2907300051-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FW9DLU1YMdC8rZiJDCRdo%2Fuploads%2FI83jvmicbdanXcpBBMHe%2Fimage.png?alt=media&amp;token=d946c149-9bbf-481c-a148-ee1c1d87c830"/></p>
+<h1>Acessando os valores dos campos de estruturas</h1>
+<p>&nbsp;Para obter e modificar algum o valor de algum campo de uma estrutura, utiliza algumas das contra&ccedil;&otilde;es abaixo:</p>
+<ul>
+<li>
+<p><strong>deste</strong></p>
+</li>
+</ul>
+<ul>
+<li>
+<p><strong>destes</strong></p>
+</li>
+</ul>
+<ul>
+<li>
+<p><strong>desta</strong></p>
+</li>
+</ul>
+<ul>
+<li>
+<p><strong>destas</strong></p>
+</li>
+</ul>
+<p>Por exemplo, na estrutura a seguir:</p>
+<pre>Uma pessoa &eacute; uma estrutura com
+  Um nome,
+  Um sobrenome e
+  Uma idade.
+</pre>
+<p>Poder&iacute;amos alterar os valores dos membros individuais desta estrutura da seguinte forma:</p>
+<code>Atribua "Jo&atilde;o" para o nome desta pessoa.</code>
+<code>Atribua "da Silva" para o sobrenome desta pessoa.</code>
+<code>Atribua 30 para a idade desta pessoa.</code>
+<p>Ap&oacute;s preencher os campos da estrutura, podemos utilizar da mesma sintaxe para acess&aacute;-los</p>
+<code>Escreva o nome desta pessoa seguido de " " junto com o sobrenome desta pessoa.</code>
