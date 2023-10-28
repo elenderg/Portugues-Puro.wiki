@@ -1,4 +1,4 @@
-<p>Declaração de Variáveis Globais</p>
+<h1>Declaração e Inicialização de Variáveis Globais</h1>
 <p>Variáveis globais são declaradas com os seguintes artigos definidos:</p>
 <ul>
   <li>
@@ -25,19 +25,19 @@
 <p><strong>&lt;artigo definido&gt;</strong> <strong>&lt;nome&gt;</strong> <strong>é/são</strong> <strong>&lt;artigo indefinido&gt;</strong> <strong>&lt;tipo&gt;</strong>.</p>
 
 <p>Exemplos:</p>
-<p>A cor do ambiente de trabalho é uma cor.</p>
-<p>A aba atual é uma aba.</p>
-<p>As aspas duplas são um caractere.</p>
-<p>A estrutura para declaração de variáveis e inicializaçãp é a seguinte:</p>
+<p><code>A cor do ambiente de trabalho é uma cor.</code></p>
+<p><code>A aba atual é uma aba.</code></p>
+<p><code>As aspas duplas são um caractere.</code></p>
+<p>A estrutura para declaração de variáveis e inicialização é a seguinte:</p>
 
 <p><strong>&lt;artigo definido&gt;</strong> <strong>&lt;nome&gt;</strong> <strong>é|são</strong> <strong>&lt;artigo indefinido&gt;</strong> <strong>&lt;tipo&gt;</strong> <strong>igual a</strong> <strong>&lt;literal&gt;</strong>.</p>
 
 <p>Exemplos:</p>
-<p>A raiz de dois é uma fração igual a 99/70.</p>
-<p>O número pi é uma fração igual a 355/113.</p>
-<p>O servidor SMTP é uma string igual a "localhost".</p>
-<p>As aspas duplas são um byte igual a 34.</p>
-<p>Inicialização de Variáveis Locais</p>
+<p><code>A raiz de dois é uma fração igual a 99/70.</code></p>
+<p><code>O número pi é uma fração igual a 355/113.</code></p>
+<p><code>O servidor SMTP é uma string igual a "localhost".</code></p>
+<p><code>As aspas duplas são um byte igual a 34.</code></p>
+<h1>Declaração e Inicialização de Variáveis Locais</h1>
 <p>Variáveis locais podem ser declaradas e inicializadas dentro de rotinas e funções. Para isto basta utilizar algum dos artigos indefinidos a seguir:</p>
 <ul>
   <li>
@@ -60,7 +60,7 @@
   </li>
 </ul>
 <p>Exemplos:</p>
-<p>Atribua 0 para um número.</p>
-<p>Atribua "João" para uma string.</p>
-<p>Ative um sinalizador.</p>
-<p>Converta o byte para uma cifra hexadecimal.</p>
+<p><code>Atribua 0 para um número.</code></p>
+<p><code>Atribua "João" para uma string.</code></p>
+<p><code>Ative um sinalizador.</code></p>
+<p><code>Converta o byte para uma cifra hexadecimal.</code></p>
