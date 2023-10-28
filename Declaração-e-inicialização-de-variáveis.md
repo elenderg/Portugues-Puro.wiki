@@ -64,3 +64,4 @@
 <p><code>Atribua "João" para uma string.</code></p>
 <p><code>Ative um sinalizador.</code></p>
 <p><code>Converta o byte para uma cifra hexadecimal.</code></p>
+<font size="2" color="#1c87c9">Blue text</font>
