@@ -96,8 +96,8 @@ Um n&uacute;mero &eacute; uma estrutura com
   Uma idade.
 </pre>
 <p>Poder&iacute;amos alterar os valores dos membros individuais desta estrutura da seguinte forma:</p>
-<code>Atribua "Jo&atilde;o" para o nome desta pessoa.</code>
-<code>Atribua "da Silva" para o sobrenome desta pessoa.</code>
-<code>Atribua 30 para a idade desta pessoa.</code>
+<p><code>Atribua "Jo&atilde;o" para o nome desta pessoa.</code></p>
+<p><code>Atribua "da Silva" para o sobrenome desta pessoa.</code></p>
+<p><code>Atribua 30 para a idade desta pessoa.</code></p>
 <p>Ap&oacute;s preencher os campos da estrutura, podemos utilizar da mesma sintaxe para acess&aacute;-los</p>
-<code>Escreva o nome desta pessoa seguido de " " junto com o sobrenome desta pessoa.</code>
+<p><code>Escreva o nome desta pessoa seguido de " " junto com o sobrenome desta pessoa.</code><p>
