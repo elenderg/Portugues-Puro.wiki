@@ -77,25 +77,19 @@
 <h1>Começando a programar com Português Puro</h1>
 <p>Para iniciar a aprendizagem da linguagem Português Puro, você precisará de um ambiente de desenvolvimento adequado.</p>
 <p>Aqui está uma breve introdução sobre como dar seus primeiros passos com o Português Puro:</p>
-<ul>
+<ol>
   <li>
     <p>Escolha um ambiente de desenvolvimento integrado (IDE) que suporte o Português Puro, como o <a href="https://notepad-plus-plus.org/downloads/">Notepad++</a> ou o <a href="https://github.com/elenderg/PAL-1000">PAL-1000</a>.</p>
   </li>
-</ul>
-<ul>
   <li>
     <p>Abra o IDE e crie um novo arquivo de texto.</p>
   </li>
-</ul>
-<ul>
   <li>
     <p>Escreva o seu código no editor de texto da IDE.</p>
   </li>
-</ul>
-<ul>
   <li>
     <p>Compile e execute o programa para ver os resultados.</p>
   </li>
-</ul>
+</ol>
 <p>O ambiente de desenvolvimento integrado pode variar dependendo da escolha do IDE, mas todos eles oferecem recursos semelhantes para escrever, compilar e executar o código.</p>
 <p>Uma ferramenta útil para explorar as capacidades o Português Puro é o <a href="https://pt.wikipedia.org/wiki/Ambiente_de_desenvolvimento_integrado">Ambiente de desenvolvimento integrado</a> (ADI), denominado <a href="https://github.com/elenderg/PAL-1000">PAL-1000</a> que permite escrever código em Português Puro e executá-lo. Ele foi criado inteiramente em Português Puro com o objetivo de demonstar as capacidades da linguagem, servindo assim como uma <a href="https://pt.wikipedia.org/wiki/Prova_de_conceito">Prova de Conceito</a>.</p>
