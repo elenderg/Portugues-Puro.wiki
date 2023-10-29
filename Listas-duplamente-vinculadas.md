@@ -42,7 +42,7 @@ REMOVA uma lista desde umas listas.
 <p><code>Insira o verso ap&oacute;s os outros versos.</code></p>
 <p><code>Remova o verso desde os versos.</code></p>
 <p>A Biblioteca padr&atilde;o tamb&eacute;m aceita o comando</p>
-<p><code>"Atribua aquantidade de elementosde uma lista para uma contagem."</code></p>
+<p><code>"Atribua a quantidade de elementosde uma lista para uma contagem."</code></p>
 
 <p>As listas s&atilde;o alocadas dinamicamente ent&atilde;o &eacute; necess&aacute;rio efetuar a aloca&ccedil;&atilde;o e desaloca&ccedil;&atilde;o de mem&oacute;ria das listas manualmente, de forma expl&iacute;cita.</p>
 <p>Exemplos de aloca&ccedil;&atilde;o:</p>
