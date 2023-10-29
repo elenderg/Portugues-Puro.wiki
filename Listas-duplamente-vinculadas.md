@@ -18,7 +18,7 @@ Uma estrutura de versos &eacute; uma estrutura com
 Uns versos s&atilde;o uma lista com
   Um primeiro verso e
   Um &uacute;ltimo verso.
-</pre:
+</pre>
 <p>Na Biblioteca padr&atilde;o existem rotinas diversas para trabalhar com listas.</p>
 <p>Exemplos:</p>
 
